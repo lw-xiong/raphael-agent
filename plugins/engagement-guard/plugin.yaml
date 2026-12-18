@@ -1,0 +1,25 @@
+name: engagement-guard
+version: "0.1.0"
+description: "ARTEX-derived engagement toolkit: target scope gate, interception approval rules, target noise governor, evidence-bound findings ledger, asset graph with coverage ledger, and recording traffic store with optional Fernet encryption at rest, replay, HAR import/export and an HTTP+TLS capture proxy (local recording CA). Off by default."
+author: "krishnadi-pangawira"
+provides_hooks:
+  - pre_tool_call
+  - transform_tool_result
+provides_tools:
+  - finding_record
+  - finding_verify
+  - finding_retest
+  - finding_list
+  - finding_report
+  - asset_observe
+  - asset_list
+  - asset_import
+  - asset_anchor
+  - intent_add
+  - fact_add
+  - coverage_report
+  - traffic_record
+  - traffic_list
+  - traffic_replay
+  - traffic_import_har
+  - traffic_export_har
