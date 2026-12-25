@@ -1,6 +1,6 @@
 ---
 name: hunt-ldap
-description: Use when target uses LDAP/AD authentication, corporate.
+description: "Use when target uses LDAP or Active Directory auth."
 version: 1.0.0
 author: Raphael
 license: MIT

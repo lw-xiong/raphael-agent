@@ -1,6 +1,6 @@
 ---
 name: recon-scope-triage
-description: Use when hunting recon scope triage vulnerabilities on a.
+description: "Use when triaging scope and starting recon on a target."
 version: 1.0.0
 author: Raphael
 license: MIT

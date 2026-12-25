@@ -1,6 +1,6 @@
 ---
 name: evidence-hygiene
-description: Use when hunting evidence hygiene vulnerabilities on a.
+description: "Use when collecting and binding evidence in a hunt."
 version: 1.0.0
 author: Raphael
 license: MIT

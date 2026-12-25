@@ -1,6 +1,6 @@
 ---
 name: hunt-host-header
-description: Use when hunting hunt host header vulnerabilities on a.
+description: "Use when testing host-header injection and routing."
 version: 1.0.0
 author: Raphael
 license: MIT

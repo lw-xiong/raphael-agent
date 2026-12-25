@@ -1,6 +1,6 @@
 ---
 name: mid-engagement-ir-detection
-description: Use when (a) running ANY active engagement against a.
+description: "Use when an active engagement needs IR detection cover."
 version: 1.0.0
 author: Raphael
 license: MIT

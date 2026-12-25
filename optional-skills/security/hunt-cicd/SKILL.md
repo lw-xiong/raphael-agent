@@ -1,6 +1,6 @@
 ---
 name: hunt-cicd
-description: Use when target has a public GitHub/GitLab org, exposed.
+description: "Use when the target has a public org or exposed CI/CD."
 version: 1.0.0
 author: Raphael
 license: MIT

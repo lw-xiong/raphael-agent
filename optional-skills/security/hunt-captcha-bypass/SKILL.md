@@ -1,6 +1,6 @@
 ---
 name: hunt-captcha-bypass
-description: Use when hunting hunt captcha bypass vulnerabilities on a.
+description: "Use when a CAPTCHA blocks automated testing."
 version: 1.0.0
 author: Raphael
 license: MIT

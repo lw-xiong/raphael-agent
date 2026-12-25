@@ -1,6 +1,6 @@
 ---
 name: offensive-osint
-description: Use when hunting offensive osint vulnerabilities on a.
+description: "Use when running offensive OSINT on a person or company."
 version: 1.0.0
 author: Raphael
 license: MIT

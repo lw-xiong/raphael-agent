@@ -1,6 +1,6 @@
 ---
 name: cloud-iam-deep
-description: Use when an AWS key / Azure secret / GCP service account.
+description: "Use when a found AWS key, Azure secret or GCP SA is live."
 version: 1.0.0
 author: Raphael
 license: MIT

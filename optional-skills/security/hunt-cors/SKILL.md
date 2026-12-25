@@ -1,6 +1,6 @@
 ---
 name: hunt-cors
-description: Use when testing API endpoints, SPAs, or any app emitting.
+description: "Use when testing CORS on APIs and SPAs."
 version: 1.0.0
 author: Raphael
 license: MIT

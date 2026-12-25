@@ -1,6 +1,6 @@
 ---
 name: hunt-forgot-password
-description: Use when hunting hunt forgot password vulnerabilities on.
+description: "Use when hunting forgot-password and reset flows."
 version: 1.0.0
 author: Raphael
 license: MIT

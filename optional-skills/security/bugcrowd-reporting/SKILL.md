@@ -1,6 +1,6 @@
 ---
 name: bugcrowd-reporting
-description: Use when filing a Bugcrowd submission, when VRT default.
+description: "Use when filing a Bugcrowd submission or mapping VRT."
 version: 1.0.0
 author: Raphael
 license: MIT

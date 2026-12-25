@@ -1,6 +1,6 @@
 ---
 name: hunt-dom
-description: Use when hunting DOM-XSS, client-side auth bypass, or.
+description: "Use when hunting DOM-XSS and client-side auth bypass."
 version: 1.0.0
 author: Raphael
 license: MIT

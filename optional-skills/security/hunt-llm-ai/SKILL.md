@@ -1,6 +1,6 @@
 ---
 name: hunt-llm-ai
-description: Use when hunting AI features, chatbots, RAG, agentic.
+description: "Use when hunting LLM features: chatbots, RAG, agents."
 version: 1.0.0
 author: Raphael
 license: MIT

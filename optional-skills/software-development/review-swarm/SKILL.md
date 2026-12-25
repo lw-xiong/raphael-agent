@@ -1,6 +1,6 @@
 ---
 name: review-swarm
-description: Parallel read-only multi-agent review of a git diff or.
+description: "Parallel read-only multi-agent review of a git diff."
 version: 1.0.0
 author: Raphael (adapted from Dimillian/Skills via sickn33/agentic-awesome-skills)
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: hunt-lfi
-description: Use when hunting file-include or path-traversal bugs on.
+description: "Use when hunting file inclusion and path traversal."
 version: 1.0.0
 author: Raphael
 license: MIT

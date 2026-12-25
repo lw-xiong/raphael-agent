@@ -1,6 +1,6 @@
 ---
 name: hunt-clickjacking
-description: Use when hunting hunt clickjacking vulnerabilities on a.
+description: "Use when testing UI redress and clickjacking surfaces."
 version: 1.0.0
 author: Raphael
 license: MIT

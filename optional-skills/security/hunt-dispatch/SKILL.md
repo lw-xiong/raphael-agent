@@ -1,6 +1,6 @@
 ---
 name: hunt-dispatch
-description: Use when /hunt has just received a mode answer (redteam.
+description: "Use when /hunt has just received a mode answer."
 version: 1.0.0
 author: Raphael
 license: MIT

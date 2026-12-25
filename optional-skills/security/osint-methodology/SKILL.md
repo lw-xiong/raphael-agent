@@ -1,6 +1,6 @@
 ---
 name: osint-methodology
-description: Use when hunting osint methodology vulnerabilities on a.
+description: "Use when structuring an OSINT investigation end to end."
 version: 1.0.0
 author: Raphael
 license: MIT

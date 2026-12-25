@@ -32,14 +32,14 @@ concurrency:
 jobs:
   track:
     name: Update the install-e2e-red tracker
-    runs-on: blacksmith-4vcpu-ubuntu-2404
+    runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
       contents: read
       actions: read
       issues: write
     steps:
-      - uses: useblacksmith/checkout@25227e61ff9dafe400e22fa487b673eac4e4409a  # v1
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           sparse-checkout: tests/install/e2e-assets/red-tracker.mjs
           sparse-checkout-cone-mode: false

@@ -1,6 +1,6 @@
 ---
 name: hunt-auth-bypass
-description: Use when hunting auth bypass — see the Legacy-Protocol.
+description: "Use when hunting auth bypass via legacy protocols."
 version: 1.0.0
 author: Raphael
 license: MIT

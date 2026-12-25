@@ -1,6 +1,6 @@
 ---
 name: hunt-tls-network
-description: Use when hunting hunt tls network vulnerabilities on a.
+description: "Use when hunting TLS, cipher and network-layer issues."
 version: 1.0.0
 author: Raphael
 license: MIT

@@ -1,7 +1,7 @@
 ---
 
 name: cua-driver
-description: Drive a native GUI app (macOS, Windows, Linux) via the.
+description: "Drive native GUI apps via screenshots, mouse and keyboard."
 version: 0.34.0
 author: Raphael Agent
 license: MIT

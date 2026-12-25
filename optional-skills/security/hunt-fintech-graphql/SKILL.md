@@ -1,6 +1,6 @@
 ---
 name: hunt-fintech-graphql
-description: Use when hunting a fintech, banking, payments, wallet.
+description: "Use when hunting fintech GraphQL: payments, wallets."
 version: 1.0.0
 author: Raphael
 license: MIT

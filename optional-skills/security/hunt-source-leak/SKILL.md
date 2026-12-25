@@ -1,6 +1,6 @@
 ---
 name: hunt-source-leak
-description: Use when hunting hunt source leak vulnerabilities on a.
+description: "Use when hunting source-map leaks and exposed secrets."
 version: 1.0.0
 author: Raphael
 license: MIT

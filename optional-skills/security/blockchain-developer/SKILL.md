@@ -1,6 +1,6 @@
 ---
 name: blockchain-developer
-description: Build production-ready Web3 applications, smart.
+description: "Build production-ready Web3 apps and smart contracts."
 version: 1.0.0
 author: Raphael (adapted from community via sickn33/agentic-awesome-skills)
 license: MIT

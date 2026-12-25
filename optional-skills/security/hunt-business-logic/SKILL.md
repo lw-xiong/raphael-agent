@@ -1,6 +1,6 @@
 ---
 name: hunt-business-logic
-description: Use when hunting business logic — heavy emphasis on.
+description: "Use when hunting business logic flaws; abuse workflows."
 version: 1.0.0
 author: Raphael
 license: MIT

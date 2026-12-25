@@ -1,6 +1,6 @@
 ---
 name: hunt-laravel
-description: Use when target runs Laravel (PHP) — detected via.
+description: "Use when target runs Laravel (PHP); detect via fingerprint."
 version: 1.0.0
 author: Raphael
 license: MIT

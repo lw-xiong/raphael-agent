@@ -1,6 +1,6 @@
 ---
 name: hunt-deserialization
-description: Use when target runs Java, PHP serialization, Python.
+description: "Use when hunting Java, PHP and Python deserialization."
 version: 1.0.0
 author: Raphael
 license: MIT

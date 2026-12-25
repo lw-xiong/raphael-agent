@@ -1,6 +1,6 @@
 ---
 name: hunt-file-upload
-description: Use when testing file upload features, avatar/attachment.
+description: "Use when testing file uploads and avatar attachments."
 version: 1.0.0
 author: Raphael
 license: MIT

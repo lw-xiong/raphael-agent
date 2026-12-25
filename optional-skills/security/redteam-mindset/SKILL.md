@@ -1,6 +1,6 @@
 ---
 name: redteam-mindset
-description: Use when hunting redteam mindset vulnerabilities on a.
+description: "Use when planning a hunt from the attacker's viewpoint."
 version: 1.0.0
 author: Raphael
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: hunt-api-misconfig
-description: Use when hunting API misconfigs, mass-assignment.
+description: "Use when hunting API misconfigs and mass assignment."
 version: 1.0.0
 author: Raphael
 license: MIT

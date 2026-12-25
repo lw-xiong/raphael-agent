@@ -1,6 +1,6 @@
 ---
 name: hunt-cloud-misconfig
-description: Use when hunting cloud-native storage and compute.
+description: "Use when hunting cloud storage and compute misuse."
 version: 1.0.0
 author: Raphael
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: hunt-nextjs
-description: Use when target runs Next.
+description: "Use when target runs Next.js; hunt Next-specific bugs."
 version: 1.0.0
 author: Raphael
 license: MIT

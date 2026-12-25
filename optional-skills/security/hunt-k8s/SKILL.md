@@ -1,6 +1,6 @@
 ---
 name: hunt-k8s
-description: Use when target runs containerized infra, exposes K8s.
+description: "Use when target runs containers or exposes Kubernetes."
 version: 1.0.0
 author: Raphael
 license: MIT

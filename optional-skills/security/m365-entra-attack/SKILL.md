@@ -1,6 +1,6 @@
 ---
 name: m365-entra-attack
-description: Use when hunting m365 entra attack vulnerabilities on a.
+description: "Use when hunting M365 and Entra ID attack surfaces."
 version: 1.0.0
 author: Raphael
 license: MIT

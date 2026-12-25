@@ -1,6 +1,6 @@
 ---
 name: hunt-brute-force
-description: Use when hunting hunt brute force vulnerabilities on a.
+description: "Use when brute-forcing logins, OTPs and rate limits."
 version: 1.0.0
 author: Raphael
 license: MIT

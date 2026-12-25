@@ -1,6 +1,6 @@
 ---
 name: meme-coin-audit
-description: Use when hunting meme coin audit vulnerabilities on a.
+description: "Use when auditing meme-coin contracts and tokenomics."
 version: 1.0.0
 author: Raphael
 license: MIT

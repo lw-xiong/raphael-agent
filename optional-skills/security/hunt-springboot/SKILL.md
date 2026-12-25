@@ -1,6 +1,6 @@
 ---
 name: hunt-springboot
-description: Use when target runs Spring Boot — detected via.
+description: "Use when target runs Spring Boot; detect via fingerprint."
 version: 1.0.0
 author: Raphael
 license: MIT

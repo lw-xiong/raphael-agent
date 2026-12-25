@@ -1,6 +1,6 @@
 ---
 name: bb-local-toolkit
-description: Use when hunting bb local toolkit vulnerabilities on a.
+description: "Use when hunting bb local toolkit vulnerabilities."
 version: 1.0.0
 author: Raphael
 license: MIT

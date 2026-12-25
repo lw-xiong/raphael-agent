@@ -1,6 +1,6 @@
 ---
 name: hunt-csrf
-description: Use when hunting modern CSRF — heavy emphasis on.
+description: "Use when hunting modern CSRF across app surfaces."
 version: 1.0.0
 author: Raphael
 license: MIT

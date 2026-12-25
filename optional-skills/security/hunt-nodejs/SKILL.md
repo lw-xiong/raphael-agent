@@ -1,6 +1,6 @@
 ---
 name: hunt-nodejs
-description: Use when target runs Node.
+description: "Use when target runs Node.js; hunt Node-specific bugs."
 version: 1.0.0
 author: Raphael
 license: MIT

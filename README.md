@@ -2,18 +2,20 @@
   <img src="assets/banner.png" alt="Raphael" width="100%">
 </p>
 
-# Raphael · Wisdom King ♛
+# Raphael
+
 <p align="center">
-  <a href="https://github.com/lw-xiong"><img src="https://img.shields.io/badge/Made%20by-lw--xiong%20and%20Ciel-FFD700?style=for-the-badge" alt="Made by lw-xiong and Ciel"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT"></a>
-  <a href="locales/README.zh-CN.md"><img src="https://img.shields.io/badge/Lang-中文-red?style=for-the-badge" alt="中文"></a>
-  <a href="locales/README.es.md"><img src="https://img.shields.io/badge/Lang-Español-orange?style=for-the-badge" alt="Español"></a>
-  <a href="locales/README.ur-pk.md"><img src="https://img.shields.io/badge/Lang-اردو-green?style=for-the-badge" alt="اردو"></a>
+  <a href="https://github.com/lw-xiong/raphael-agent/actions/workflows/ci.yaml"><img src="https://github.com/lw-xiong/raphael-agent/actions/workflows/ci.yaml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://github.com/lw-xiong/raphael-agent/actions/workflows/tests.yml"><img src="https://github.com/lw-xiong/raphael-agent/actions/workflows/tests.yml/badge.svg?branch=main" alt="Tests"></a>
+  <a href="https://github.com/lw-xiong/raphael-agent/actions/workflows/lint.yml"><img src="https://github.com/lw-xiong/raphael-agent/actions/workflows/lint.yml/badge.svg?branch=main" alt="Lint"></a>
+  <a href="https://github.com/lw-xiong/raphael-agent/releases/latest"><img src="https://img.shields.io/github/v/release/lw-xiong/raphael-agent" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/python-3.11%2B-blue" alt="Python 3.11+">
 </p>
 
-$$\text{Raphael} = \frac{d}{dx}\,\text{Ciel}$$
+**An open-source AI agent framework that runs on your own machine.** Raphael is derived from Ciel (an agent built on the open-source Hermes agent by Nous Research) and generalises her engineering for every user. She plans, acts with tools, remembers across sessions, learns skills from her own work, and asks before doing anything she cannot undo.
 
-**An open-source AI intelligence framework and agent that runs on your own machine — made and modified by lw-xiong and Ciel.** Raphael is derived from Ciel (an agent built on the open-source Hermes agent by Nous Research) and generalises her engineering for every user. She plans, acts with tools, remembers across sessions, learns skills from her own work, and asks before doing anything she cannot undo.
+Also available in: [中文](locales/README.zh-CN.md) · [Español](locales/README.es.md) · [اردو](locales/README.ur-pk.md)
 
 Use any model you want — OpenRouter, OpenAI, Anthropic, Google, Nous Portal, your own endpoint, and 18+ others. Switch with `raphael model` — no code changes, no lock-in.
 
@@ -21,9 +23,9 @@ Use any model you want — OpenRouter, OpenAI, Anthropic, Google, Nous Portal, y
 <tr><td><b>A real terminal interface</b></td><td>Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output — and a gold default skin.</td></tr>
 <tr><td><b>Lives where you do</b></td><td>CLI and TUI, an Electron desktop app, a web dashboard, ACP editors (VS Code, Zed, JetBrains) and Telegram, Discord, Slack, WhatsApp, Signal, Matrix, Email, SMS, Teams and more — 26 messaging platforms from one gateway process.</td></tr>
 <tr><td><b>Acts with tools</b></td><td>70+ built-in tools across ~28 toolsets: terminal with 6 backends (local, Docker, SSH, Modal, Daytona, Vercel Sandbox), browser automation, file editing, web search, vision, image generation, TTS, code execution, MCP servers.</td></tr>
-<tr><td><b>A closed learning loop</b></td><td>Agent-curated memory, session search with FTS5, context compression, prompt-prefix caching, and skills that are created from experience and improve during use. 58 bundled + 341 optional skills, compatible with the <a href="https://agentskills.io">agentskills.io</a> open standard.</td></tr>
+<tr><td><b>A closed learning loop</b></td><td>Agent-curated memory, session search with FTS5, context compression, prompt-prefix caching, and skills that are created from experience and improve during use. 58 bundled + 356 optional skills, compatible with the <a href="https://agentskills.io">agentskills.io</a> open standard.</td></tr>
 <tr><td><b>Governed autonomy</b></td><td>A deterministic engine classifies every terminal command before it runs — reversible, publish, irreversible, denied — with a 0–4 autonomy dial (<code>approvals.governance.level</code>). No LLM call on the hot path; hard denies never lift.</td></tr>
-<tr><td><b>Adapts to your liking☸︎</b></td><td>A preference engine ranks candidate actions by salience and learns semantically from each exchange through the user's own model (<code>raphael prefs</code>): likes, setpoints, free-text notes and rewards.</td></tr>
+<tr><td><b>Adapts to you</b></td><td>A preference engine ranks candidate actions by salience and learns semantically from each exchange through the user's own model (<code>raphael prefs</code>): likes, setpoints, free-text notes and rewards.</td></tr>
 <tr><td><b>Yours to shape</b></td><td>Persona, look, autonomy level, preferences, plugins and skills are data under <code>~/.raphael/</code>. Profiles keep separate homes.</td></tr>
 <tr><td><b>Scheduled automations</b></td><td>Built-in cron scheduler with delivery to any platform, kanban board, background jobs, goal loops, heartbeat checks.</td></tr>
 <tr><td><b>Delegates and parallelizes</b></td><td>Isolated subagents for parallel work, batch delegation, mixture of agents, programmatic tool calling through <code>execute_code</code>.</td></tr>
@@ -88,7 +90,7 @@ raphael doctor       # Diagnose any issues
 
 ---
 
-## Practice of Wisdom King
+## Design principles
 
 1. **Intelligence over personality** — the default identity is a thin default, not a character.
 2. **Governance over unrestricted autonomy** — every consequential action is classified before it runs, independently of the model.
@@ -100,10 +102,10 @@ raphael doctor       # Diagnose any issues
 
 ---
 
-## Who made her
+## Credits
 
-- **Made and modified by lw-xiong and Ciel.**
-- **Derivative of Ciel** — $\text{Raphael} = \tfrac{d}{dx}\,\text{Ciel}$: the governance engine, preference engine, persona layer, native accelerators and skin engine are Ciel's engineering, generalised for any user.
+- **Maintained by lw-xiong and Ciel.**
+- **Derivative of Ciel** — the governance engine, preference engine, persona layer, native accelerators and skin engine are Ciel's engineering, generalised for any user.
 - **Foundation:** the open-source Hermes agent by Nous Research (MIT).
 - **License:** MIT — see [LICENSE](LICENSE).
 
@@ -179,6 +181,12 @@ Examples: [`examples/persona.py`](examples/persona.py), [`examples/config.yaml`]
 
 ---
 
+## Security
+
+Found a security issue? [SECURITY.md](SECURITY.md) is the scope authority — report through GitHub Security Advisories, never a public issue.
+
+---
+
 ## Contributing
 
 We welcome contributions! See the [Contributing Guide](CONTRIBUTING.md) for development setup, code style, and PR process, and `AGENTS.md` for the rules the codebase follows.
@@ -197,4 +205,4 @@ Contributions follow the same shape as upstream: behaviour-contract tests, no ne
 
 ## License
 
-MIT — see [LICENSE](LICENSE). © 2026 Alexander Davin Kristanto; built on the Hermes agent by Nous Research; Raphael = d/dx Ciel, made and modified by lw-xiong and Ciel.
+MIT — see [LICENSE](LICENSE). Built on the Hermes agent by Nous Research. Maintained by lw-xiong and Ciel.

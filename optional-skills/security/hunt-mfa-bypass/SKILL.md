@@ -1,6 +1,6 @@
 ---
 name: hunt-mfa-bypass
-description: Use when hunting auth bypass, MFA flows, chaining.
+description: "Use when hunting MFA bypass and chained auth flows."
 version: 1.0.0
 author: Raphael
 license: MIT

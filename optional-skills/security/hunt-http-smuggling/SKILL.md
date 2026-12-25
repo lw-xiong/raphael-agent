@@ -1,6 +1,6 @@
 ---
 name: hunt-http-smuggling
-description: Use when hunting H1 paid programs running CDN+origin.
+description: "Use when hunting HTTP smuggling behind CDN plus origin."
 version: 1.0.0
 author: Raphael
 license: MIT

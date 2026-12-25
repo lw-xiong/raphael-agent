@@ -1,6 +1,6 @@
 ---
 name: triage-validation
-description: Use when hunting triage validation vulnerabilities on a.
+description: "Use when triaging and validating candidate findings."
 version: 1.0.0
 author: Raphael
 license: MIT

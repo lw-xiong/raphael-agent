@@ -1,6 +1,6 @@
 ---
 name: hunt-jwt-crypto
-description: Use when the app authenticates with a JSON Web Token (an.
+description: "Use when the app authenticates with a JWT."
 version: 1.0.0
 author: Raphael
 license: MIT

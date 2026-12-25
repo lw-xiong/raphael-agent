@@ -1,6 +1,6 @@
 ---
 name: hunt-ato
-description: Use when hunting ATO chains, testing password reset /.
+description: "Use when hunting ATO chains and password reset flows."
 version: 1.0.0
 author: Raphael
 license: MIT

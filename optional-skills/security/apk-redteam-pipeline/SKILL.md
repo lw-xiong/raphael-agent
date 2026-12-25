@@ -1,6 +1,6 @@
 ---
 name: apk-redteam-pipeline
-description: Use when target has a mobile app catalogue (Play Store.
+description: "Use when the target ships Android or iOS app catalogues."
 version: 1.0.0
 author: Raphael
 license: MIT

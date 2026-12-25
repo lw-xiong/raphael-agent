@@ -1,6 +1,6 @@
 ---
 name: enterprise-vpn-attack
-description: Use when hunting enterprise vpn attack vulnerabilities on.
+description: "Use when hunting enterprise VPN attack surface on a target."
 version: 1.0.0
 author: Raphael
 license: MIT

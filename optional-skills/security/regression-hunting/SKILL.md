@@ -1,6 +1,6 @@
 ---
 name: regression-hunting
-description: "Use when re-testing a target you've hunted before, on a."
+description: "Use when re-testing a target you have hunted before."
 version: 1.0.0
 author: Raphael
 license: MIT

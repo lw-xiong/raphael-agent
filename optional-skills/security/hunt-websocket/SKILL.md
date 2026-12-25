@@ -1,6 +1,6 @@
 ---
 name: hunt-websocket
-description: "Use when target has WebSocket endpoints (ws:// or."
+description: "Use when target has WebSocket endpoints (ws:// or wss://)."
 version: 1.0.0
 author: Raphael
 license: MIT

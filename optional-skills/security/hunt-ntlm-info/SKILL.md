@@ -1,6 +1,6 @@
 ---
 name: hunt-ntlm-info
-description: "Use when target advertises `WWW-Authenticate: NTLM` or."
+description: "Use when a target advertises NTLM or Negotiate auth."
 version: 1.0.0
 author: Raphael
 license: MIT

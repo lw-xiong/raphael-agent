@@ -1,6 +1,6 @@
 ---
 name: hunt-html-injection
-description: Use when testing text-display surfaces (search results.
+description: "Use when testing text-display surfaces for injection."
 version: 1.0.0
 author: Raphael
 license: MIT

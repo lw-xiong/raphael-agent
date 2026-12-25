@@ -1,6 +1,6 @@
 ---
 name: hunt-cache-poison
-description: Use when hunting cache poisoning, Web Cache Deception.
+description: "Use when hunting cache poisoning and cache deception."
 version: 1.0.0
 author: Raphael
 license: MIT

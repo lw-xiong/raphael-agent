@@ -1,6 +1,6 @@
 ---
 name: book-to-skill
-description: Use when turning a book, PDF, EPUB or docx into a.
+description: "Use when turning a book, PDF, EPUB or docx into a skill."
 version: 1.0.0
 author: Raphael Agent
 license: MIT

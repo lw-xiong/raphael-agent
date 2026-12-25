@@ -1,6 +1,6 @@
 ---
 name: hunt-nosqli
-description: Use when target uses MongoDB/Mongoose, CouchDB, Redis, or.
+description: "Use when target uses MongoDB, CouchDB, Redis or DynamoDB."
 version: 1.0.0
 author: Raphael
 license: MIT

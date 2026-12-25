@@ -1,6 +1,6 @@
 ---
 name: security-arsenal
-description: Use when you need specific payloads for.
+description: "Use when you need specific payloads for an attack class."
 version: 1.0.0
 author: Raphael
 license: MIT
