@@ -1,15 +1,15 @@
-"""Recording traffic store, replay and plain-HTTP recording proxy for engagement-guard.
+"""Recording traffic store, replay and plain-HTTP recording proxy for red-mode.
 
 Keeps the captured request/response that justifies a finding. An exchange is stored with the exact
 request method, URL, headers and body and the response status, headers and body; bodies are capped
 at 256 KiB like ARTEX's capture extension. ``replay_exchange`` re-issues the recorded request and
 records the new exchange. ``RecordingProxy`` is a small opt-in HTTP forward proxy that records every
 plain-HTTP exchange it forwards and mints per-host certificates from a local recording CA to
-intercept HTTPS ``CONNECT`` traffic (the CA is created under ``<raphael home>/engagement-guard/ca``;
+intercept HTTPS ``CONNECT`` traffic (the CA is created under ``<raphael home>/red-mode/ca``;
 trust ``ca.crt`` on the client to capture TLS). ``import_har``/``export_har`` move exchanges to and
 from browser HAR files.
 
-State lives at ``<raphael home>/engagement-guard/traffic.json`` (atomic replace, process lock).
+State lives at ``<raphael home>/red-mode/traffic.json`` (atomic replace, process lock).
 """
 
 from __future__ import annotations
@@ -27,7 +27,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any, Optional
 from urllib.parse import urlparse
 
-from raphael_constants import get_raphael_home
+from . import store
 
 from . import ca, store
 
@@ -52,7 +52,7 @@ _HOP_HEADERS = frozenset(
 
 
 def _path():
-    return get_raphael_home() / "engagement-guard" / "traffic.json"
+    return store.state_dir() / "traffic.json"
 
 
 def _load() -> dict[str, Any]:
@@ -493,7 +493,7 @@ def export_har() -> dict[str, Any]:
     return {
         "log": {
             "version": "1.2",
-            "creator": {"name": "engagement-guard"},
+            "creator": {"name": "red-mode"},
             "entries": entries,
         }
     }

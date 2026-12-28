@@ -1,4 +1,4 @@
-"""Asset-graph, coverage, traffic tools and CLI command for engagement-guard."""
+"""Asset-graph, coverage, traffic tools and CLI command for red-mode."""
 
 from __future__ import annotations
 
@@ -426,7 +426,7 @@ def cli_handler(args: argparse.Namespace) -> int:
     if cmd == "proxy":
         proxy = traffic.RecordingProxy(host=args.host, port=args.port)
         proxy.start()
-        print(f"engagement-guard recording proxy on {proxy.url} (Ctrl+C to stop)")
+        print(f"red-mode recording proxy on {proxy.url} (Ctrl+C to stop)")
         try:
             while proxy._thread is not None and proxy._thread.is_alive():
                 time.sleep(0.5)
@@ -446,7 +446,7 @@ def cli_handler(args: argparse.Namespace) -> int:
     if cmd == "traffic":
         if args.action == "import":
             if not args.exchange_id:
-                print("usage: engagement-guard traffic import FILE")
+                print("usage: red-mode traffic import FILE")
                 return 2
             from pathlib import Path
 
@@ -472,7 +472,7 @@ def cli_handler(args: argparse.Namespace) -> int:
             return 0
         if args.action == "replay":
             if not args.exchange_id:
-                print("usage: engagement-guard traffic replay EXCHANGE_ID")
+                print("usage: red-mode traffic replay EXCHANGE_ID")
                 return 2
             headers = {}
             for raw in getattr(args, "header", None) or []:

@@ -1,11 +1,11 @@
-"""Asset graph + coverage ledger for the engagement-guard plugin.
+"""Asset graph + coverage ledger for the red-mode plugin.
 
 Compact port of ARTEX's shared asset graph and coverage ledger: assets of kind ``root_domain``,
 ``subdomain``, ``ip``, ``service``, ``app`` and ``endpoint`` are deduplicated by the program, parent
 chains are derived automatically, and intents/facts/findings anchor to assets so every asset knows
 whether it was tested and every direction knows which assets it touched.
 
-State lives at ``<raphael home>/engagement-guard/graph.json`` (atomic replace, process lock).
+State lives at ``<raphael home>/red-mode/graph.json`` (atomic replace, process lock).
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ import time
 from typing import Any, Optional
 from urllib.parse import urlparse
 
-from raphael_constants import get_raphael_home
+from . import store
 
 from . import store
 
@@ -32,7 +32,7 @@ _HOST_RE = re.compile(
 
 
 def _path():
-    return get_raphael_home() / "engagement-guard" / "graph.json"
+    return store.state_dir() / "graph.json"
 
 
 def _load() -> dict[str, Any]:

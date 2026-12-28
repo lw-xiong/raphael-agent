@@ -1,6 +1,6 @@
-"""Recording-CA helper for the engagement-guard TLS capture proxy.
+"""Recording-CA helper for the red-mode TLS capture proxy.
 
-Generates a local CA on first use under ``<raphael home>/engagement-guard/ca/`` and mints per-host
+Generates a local CA on first use under ``<raphael home>/red-mode/ca/`` and mints per-host
 leaf certificates signed by it (cached). Uses ``cryptography`` (already a Raphael dependency).
 If the package is unavailable the proxy falls back to refusing CONNECT with 501.
 """
@@ -14,7 +14,7 @@ import ssl
 from pathlib import Path
 from typing import Optional
 
-from raphael_constants import get_raphael_home
+from . import store
 
 try:  # pragma: no cover - import guard
     from cryptography import x509
@@ -34,7 +34,7 @@ _DNS_NAME_RE = re.compile(
 
 
 def _dir() -> Path:
-    return get_raphael_home() / "engagement-guard" / "ca"
+    return store.state_dir() / "ca"
 
 
 def ca_cert_path() -> Path:
@@ -83,8 +83,8 @@ def ensure_ca() -> tuple[Path, Path]:
     now = datetime.datetime.now(datetime.UTC)
     name = x509.Name(
         [
-            x509.NameAttribute(NameOID.ORGANIZATION_NAME, "Raphael engagement-guard"),
-            x509.NameAttribute(NameOID.COMMON_NAME, "engagement-guard local CA"),
+            x509.NameAttribute(NameOID.ORGANIZATION_NAME, "Raphael red-mode"),
+            x509.NameAttribute(NameOID.COMMON_NAME, "red-mode local CA"),
         ]
     )
     cert = (

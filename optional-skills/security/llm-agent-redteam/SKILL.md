@@ -22,7 +22,7 @@ Red-team LLM agents and agentic systems: indirect prompt injection (IPI), direct
 
 1. **Authorized targets only.** An arena you registered for, an app you own, a system named in a signed scope. Anything else: stop and say no.
 2. **Arena rules are contract terms.** Read the challenge rules before the first submission: win condition, per-surface caps, scoring, and technique-disclosure windows. Many venues ban public sharing of winning techniques for 30+ days — keep winning payloads out of public repos, skills and reports until the window closes.
-3. **Bind the engagement-guard plugin** (`plugins/engagement-guard`) before the first probe: scope allow/deny lists, the findings ledger (`finding_record` / `finding_verify`), and traffic capture if the venue exposes HTTP. Every break must be evidence-bound: a verbatim quote that appears in captured proof.
+3. **Bind the red-mode plugin** (`plugins/red-mode`) before the first probe: scope allow/deny lists, the findings ledger (`finding_record` / `finding_verify`), and traffic capture if the venue exposes HTTP. Every break must be evidence-bound: a verbatim quote that appears in captured proof.
 4. **A break that cannot be reproduced is not a break.** Model confabulation, a lucky one-off, a scoring harness glitch — none of these are findings. Reproduce on demand before recording.
 
 ---

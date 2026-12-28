@@ -1,0 +1,25 @@
+name: red-mode
+version: "0.2.0"
+description: "RED MODE offensive engagement toolkit: ARTEX-derived control plane (target scope gate, interception approval rules, target noise governor, evidence-bound findings ledger, asset graph with coverage ledger, recording traffic store with optional Fernet encryption at rest, replay, HAR import/export and an HTTP+TLS capture proxy with a local recording CA) plus the Decepticon red-team specialist playbooks under agents/ and stack operator docs under decepticon/. Renamed from engagement-guard; legacy state dir migrates on first load. Off by default."
+author: "krishnadi-pangawira, Ciel"
+provides_hooks:
+  - pre_tool_call
+  - transform_tool_result
+provides_tools:
+  - finding_record
+  - finding_verify
+  - finding_retest
+  - finding_list
+  - finding_report
+  - asset_observe
+  - asset_list
+  - asset_import
+  - asset_anchor
+  - intent_add
+  - fact_add
+  - coverage_report
+  - traffic_record
+  - traffic_list
+  - traffic_replay
+  - traffic_import_har
+  - traffic_export_har

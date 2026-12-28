@@ -1,4 +1,4 @@
-"""engagement-guard plugin — scope gate, interception rules and target noise governor.
+"""red-mode plugin — scope gate, interception rules and target noise governor.
 
 Ports three control-plane features from ARTEX (github.com/BaaRai/ARTEX) as a profile-level plugin:
 
@@ -13,14 +13,18 @@ Ports three control-plane features from ARTEX (github.com/BaaRai/ARTEX) as a pro
   of hammering a target.
 
 Everything is opt-in: no configured settings means every hook returns ``None``.
-Settings live under ``plugins.entries.engagement-guard.settings`` in ``config.yaml`` (read once at
+
+The plugin also ships the Decepticon red-team agent playbooks (``agents/``) and stack operator
+docs (``decepticon/``) — data for the red-mode skill: load a playbook as a subagent brief and
+report findings through the ledger tools; the hooks above keep enforcing scope.
+Settings live under ``plugins.entries.red-mode.settings`` in ``config.yaml`` (read once at
 plugin load):
 
 .. code-block:: yaml
 
     plugins:
       entries:
-        engagement-guard:
+        red-mode:
           settings:
             scope:
               allow: ["example.com", "*.example.com", "10.0.0.0/8"]
@@ -229,7 +233,7 @@ def _parse_scope(entries: Any) -> dict[str, Any]:
             try:
                 parsed["nets"].append(ipaddress.ip_network(value, strict=False))
             except ValueError:
-                logger.warning("engagement-guard: ignoring bad CIDR in scope: %r", raw)
+                logger.warning("red-mode: ignoring bad CIDR in scope: %r", raw)
             continue
         try:
             parsed["nets"].append(
@@ -275,8 +279,8 @@ def _scope_directive(
         return {
             "action": "block",
             "message": (
-                f"engagement-guard scope gate blocked this call: {', '.join(rejected)} matches "
-                "plugins.entries.engagement-guard.settings.scope.deny. Add it to scope.allow to "
+                f"red-mode scope gate blocked this call: {', '.join(rejected)} matches "
+                "plugins.entries.red-mode.settings.scope.deny. Add it to scope.allow to "
                 "switch to allow-list mode, or work on a non-denied target."
             ),
         }
@@ -290,8 +294,8 @@ def _scope_directive(
     return {
         "action": "block",
         "message": (
-            f"engagement-guard scope gate blocked this call: {', '.join(rejected)} outside the "
-            "engagement scope. Extend plugins.entries.engagement-guard.settings.scope.allow to "
+            f"red-mode scope gate blocked this call: {', '.join(rejected)} outside the "
+            "engagement scope. Extend plugins.entries.red-mode.settings.scope.allow to "
             "authorize the target, or work on an in-scope target."
         ),
     }
@@ -344,7 +348,7 @@ def _compile_rules(rules: Any) -> list[dict[str, Any]]:
         action = rule.get("action", "approve")
         if action not in ("approve", "block"):
             logger.warning(
-                "engagement-guard: rule %d has unknown action %r; skipping",
+                "red-mode: rule %d has unknown action %r; skipping",
                 index,
                 action,
             )
@@ -361,7 +365,7 @@ def _compile_rules(rules: Any) -> list[dict[str, Any]]:
                 entry["regex"] = re.compile(rule["regex"])
             except re.error as err:
                 logger.warning(
-                    "engagement-guard: skipping rule %d with invalid regex %r: %s",
+                    "red-mode: skipping rule %d with invalid regex %r: %s",
                     index,
                     rule["regex"],
                     err,
@@ -399,7 +403,7 @@ def _rules_directive(
     for rule in rules:
         if not _rule_matches(rule, tool_name, args):
             continue
-        label = f"engagement-guard approval rule #{rule['index']}"
+        label = f"red-mode approval rule #{rule['index']}"
         if rule["action"] == "block":
             return {
                 "action": "block",
@@ -409,7 +413,7 @@ def _rules_directive(
             approve = {
                 "action": "approve",
                 "message": rule["message"] or f"{label} matched this call; approve it?",
-                "rule_key": f"engagement-guard:rule:{rule['index']}",
+                "rule_key": f"red-mode:rule:{rule['index']}",
             }
     return None, approve
 
@@ -507,7 +511,7 @@ def _make_governor(noise: Any) -> Optional[tuple[NoiseGovernor, str]]:
     if base is None and not all(k in noise for k in ("rate", "burst")):
         if profile:
             logger.warning(
-                "engagement-guard: unknown noise profile %r; governor off", profile
+                "red-mode: unknown noise profile %r; governor off", profile
             )
         return None
     cfg = dict(base or _NOISE_PROFILES["balanced"])
@@ -592,7 +596,7 @@ def _on_pre_tool_call(
             return {
                 "action": "block",
                 "message": (
-                    f"engagement-guard noise governor ({profile}) throttled {host}: retry after "
+                    f"red-mode noise governor ({profile}) throttled {host}: retry after "
                     f"{wait_s:.1f}s (per-host rate {governor.rate:g}/s, burst {governor.burst:g})."
                 ),
             }
@@ -809,7 +813,7 @@ def register(ctx) -> None:
     ):
         ctx.register_tool(
             name=name,
-            toolset="engagement_guard",
+            toolset="red_mode",
             schema={"name": name, "description": desc, "parameters": schema},
             handler=handler,
         )
@@ -818,13 +822,13 @@ def register(ctx) -> None:
     for name, desc, schema, handler in registry_tools.tools():
         ctx.register_tool(
             name=name,
-            toolset="engagement_guard",
+            toolset="red_mode",
             schema={"name": name, "description": desc, "parameters": schema},
             handler=handler,
         )
     ctx.register_cli_command(
-        name="engagement-guard",
-        help="Engagement guard: recording proxy, coverage, findings report, traffic replay",
+        name="red-mode",
+        help="RED MODE: recording proxy, coverage, findings report, traffic replay",
         setup_fn=registry_tools.setup_cli,
         handler_fn=registry_tools.cli_handler,
         description="Scope/approval/noise guards and evidence ledger for authorized engagements.",

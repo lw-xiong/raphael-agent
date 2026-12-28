@@ -1,4 +1,4 @@
-"""Evidence-bound findings ledger for the engagement-guard plugin.
+"""Evidence-bound findings ledger for the red-mode plugin.
 
 Findings keep the exact evidence quote and the proof (captured response/body) that justify them.
 A finding is ``verified`` only when a non-empty proof and a verbatim evidence quote support it; the
@@ -6,7 +6,7 @@ quote is checked against the decoded body too (base64 + gzip/deflate, matching A
 decode before the quote check). Retests record ``Still reproducible`` / ``Fixed`` / ``Cannot confirm``
 without discarding the original evidence.
 
-State lives at ``<raphael home>/engagement-guard/findings.json`` (atomic replace, process lock).
+State lives at ``<raphael home>/red-mode/findings.json`` (atomic replace, process lock).
 """
 
 from __future__ import annotations
@@ -20,7 +20,7 @@ import time
 import zlib
 from typing import Any, Optional
 
-from raphael_constants import get_raphael_home
+from . import store
 
 from . import store
 
@@ -29,7 +29,7 @@ _LOCK = threading.Lock()
 
 
 def _path():
-    return get_raphael_home() / "engagement-guard" / "findings.json"
+    return store.state_dir() / "findings.json"
 
 
 def _load() -> dict[str, Any]:
