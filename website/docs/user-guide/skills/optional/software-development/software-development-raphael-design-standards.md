@@ -119,4 +119,4 @@ Treat persisted/user state as untrusted: validate known ids, finite counts, expe
 
 ---
 
-References: deepseek-harness docs/AGENTS.md (doc tier), raphael-agent AGENTS.md (invariants, footprint ladder), 9router-go AGENTS.md/ARCHITECTURE.md (table-driven tests, port contract, zero panic), TingBuDont README (ponytail convention), KERN app.js (defensive localStorage), esp32-edge-agent README (sense→decide→act minimal skeleton).
+References: deepseek-harness docs/AGENTS.md (doc tier), raphael-agent AGENTS.md (invariants, footprint ladder), 9router-go AGENTS.md/ARCHITECTURE.md (table-driven tests, port contract, zero panic), TingDongLe README (ponytail convention), KERN app.js (defensive localStorage), esp32-edge-agent README (sense→decide→act minimal skeleton).

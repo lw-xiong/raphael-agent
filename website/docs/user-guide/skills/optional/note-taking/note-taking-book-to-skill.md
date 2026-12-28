@@ -48,7 +48,7 @@ Writes `full_text.txt` + `metadata.json` to `~/.raphael/cache/scratch/book_skill
 **Scanned PDFs fail here** — the extractor refuses image-only PDFs (verified on `HSK1_Textbook.pdf`). Convert first, then feed the Markdown:
 
 ```bash
-~/.local/bin/tingbudont "<scan>.pdf" --stdout --ocr > "$HOME/.raphael/cache/scratch/<slug>.md"
+~/.local/bin/tingdongle "<scan>.pdf" --stdout --ocr > "$HOME/.raphael/cache/scratch/<slug>.md"
 .venv/bin/python scripts/extract.py "$HOME/.raphael/cache/scratch/<slug>.md"
 ```
 

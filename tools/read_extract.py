@@ -194,24 +194,24 @@ def _finalize_anydoc_text(text: Any, path: str, pdf_note: Callable[[], str]) -> 
     return (pdf_note() if Path(path).suffix.lower() == ".pdf" else "") + text.rstrip("\n") + "\n"
 
 
-_TINGBUDONT_TIMEOUT = 900.0
+_TINGDONGLE_TIMEOUT = 900.0
 
 
-def _tingbudont_pdf(path: str) -> Optional[str]:
-    """Convert a PDF through ``tingbudont`` when it is installed (native text + local OCR).
+def _tingdongle_pdf(path: str) -> Optional[str]:
+    """Convert a PDF through ``tingdongle`` when it is installed (native text + local OCR).
 
     Returns None when the binary is absent, fails, or yields nothing, so the caller
     silently falls back to anydoc. Override the binary with ``$RAPHAEL_PDF_CONVERTER``.
     Local-first is the point: a scanned document never leaves the machine unless
     hosted OCR is explicitly configured and this returns nothing.
     """
-    exe = shutil.which(os.environ.get("RAPHAEL_PDF_CONVERTER", "tingbudont"))
+    exe = shutil.which(os.environ.get("RAPHAEL_PDF_CONVERTER", "tingdongle"))
     if not exe:
         return None
     try:
         proc = subprocess.run(
             [exe, path, "--stdout", "--ocr"],
-            stdin=subprocess.DEVNULL, capture_output=True, timeout=_TINGBUDONT_TIMEOUT, check=False,
+            stdin=subprocess.DEVNULL, capture_output=True, timeout=_TINGDONGLE_TIMEOUT, check=False,
         )
     except (OSError, subprocess.SubprocessError):
         return None
@@ -224,7 +224,7 @@ def _tingbudont_pdf(path: str) -> Optional[str]:
 def _ocr_scanned_pdf(mod: Any, path: str, exc: BaseException) -> str:
     """anydoc >= 0.2 scanned-pages signal: local OCR first, then hosted OCR when a
     route exists, else teach recovery."""
-    converted = _tingbudont_pdf(path)
+    converted = _tingdongle_pdf(path)
     if converted is not None:
         return converted + "\n"
     pages = list(getattr(exc, "pages", []) or [])
@@ -270,7 +270,7 @@ def _extract_anydoc_bytes(data: bytes, path: str) -> str:
         needs_ocr = getattr(mod, "NeedsOcrError", None)
         if needs_ocr is not None and isinstance(exc, needs_ocr):
             with _temp_copy(data, ".pdf") as temp_path:
-                converted = _tingbudont_pdf(temp_path)
+                converted = _tingdongle_pdf(temp_path)
             if converted is not None:
                 return converted + "\n"
         raise ExtractionError(f"{type(exc).__name__}: {exc}") from exc
