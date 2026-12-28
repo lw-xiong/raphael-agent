@@ -19,11 +19,14 @@ Also available in: [中文](locales/README.zh-CN.md) · [Español](locales/READM
 
 Use any model you want — OpenRouter, OpenAI, Anthropic, Google, Nous Portal, your own endpoint, and 18+ others. Switch with `raphael model` — no code changes, no lock-in.
 
+## Features
+
 <table>
 <tr><td><b>A real terminal interface</b></td><td>Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output — and a gold default skin.</td></tr>
 <tr><td><b>Lives where you do</b></td><td>CLI and TUI, an Electron desktop app, a web dashboard, ACP editors (VS Code, Zed, JetBrains) and Telegram, Discord, Slack, WhatsApp, Signal, Matrix, Email, SMS, Teams and more — 26 messaging platforms from one gateway process.</td></tr>
 <tr><td><b>Acts with tools</b></td><td>70+ built-in tools across ~28 toolsets: terminal with 6 backends (local, Docker, SSH, Modal, Daytona, Vercel Sandbox), browser automation, file editing, web search, vision, image generation, TTS, code execution, MCP servers.</td></tr>
-<tr><td><b>A closed learning loop</b></td><td>Agent-curated memory, session search with FTS5, context compression, prompt-prefix caching, and skills that are created from experience and improve during use. 58 bundled + 356 optional skills, compatible with the <a href="https://agentskills.io">agentskills.io</a> open standard.</td></tr>
+<tr><td><b>Capability as plugins</b></td><td>21 bundled plugins at the edges, loaded through a narrow plugin API: <b>RED MODE</b> (offensive-engagement toolkit — target scope gate, approval rules, noise governor, evidence-bound findings ledger, asset and exploration graphs, recording traffic proxy, plus verbatim Decepticon red-team kill-chain playbooks), preference engine, kanban board, memory backends, browser and computer-use drivers, cron providers, dashboard auth, teams pipeline, image/video generation, model providers, security guidance and more.</td></tr>
+<tr><td><b>A closed learning loop</b></td><td>Agent-curated memory, session search with FTS5, context compression, prompt-prefix caching, and skills that are created from experience and improve during use. 58 bundled + 357 optional skills, compatible with the <a href="https://agentskills.io">agentskills.io</a> open standard.</td></tr>
 <tr><td><b>Governed autonomy</b></td><td>A deterministic engine classifies every terminal command before it runs — reversible, publish, irreversible, denied — with a 0–4 autonomy dial (<code>approvals.governance.level</code>). No LLM call on the hot path; hard denies never lift.</td></tr>
 <tr><td><b>Adapts to you</b></td><td>A preference engine ranks candidate actions by salience and learns semantically from each exchange through the user's own model (<code>raphael prefs</code>): likes, setpoints, free-text notes and rewards.</td></tr>
 <tr><td><b>Yours to shape</b></td><td>Persona, look, autonomy level, preferences, plugins and skills are data under <code>~/.raphael/</code>. Profiles keep separate homes.</td></tr>
@@ -57,7 +60,7 @@ Prefer a downloadable archive? Every [release](https://github.com/lw-xiong/rapha
 ### From a source checkout
 
 ```bash
-git clone -b main https://github.com/lw-xiong/raphael-agent.git
+git clone https://github.com/lw-xiong/raphael-agent.git
 cd raphael-agent
 source ./activate        # bash/zsh — provisions and activates the dev environment (fish: source ./activate.fish)
 raphael setup            # pick a provider and model (wizard)
